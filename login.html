@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parcel Smart Login</title>
+    <meta name="description" content="Log in to Parcel Smart to manage rates, labels, shipment queues, and bilingual shipping operations from one cleaner workspace." />
+    <meta name="theme-color" content="#0f2e76" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Parcel Smart" />
+    <meta property="og:title" content="Parcel Smart Login" />
+    <meta property="og:description" content="Access your Parcel Smart workspace for rates, labels, automation, and shipment visibility." />
+    <meta property="og:image" content="/og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Parcel Smart Login" />
+    <meta name="twitter:description" content="Access your Parcel Smart workspace for rates, labels, automation, and shipment visibility." />
+    <meta name="twitter:image" content="/og-image.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="login">
+    <div class="page-bg"></div>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="/index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 9.5C8 7.567 9.567 6 11.5 6H16.9C22.478 6 27 10.522 27 16.1C27 21.678 22.478 26.2 16.9 26.2H14V21.1H16.5C19.538 21.1 22 18.638 22 15.6C22 12.562 19.538 10.1 16.5 10.1H13.1V27H8V9.5Z" fill="white"/><path d="M14 15.8H19.4C21.278 15.8 22.8 17.322 22.8 19.2C22.8 21.078 21.278 22.6 19.4 22.6H14V15.8Z" fill="#A7F3D0"/><path d="M6.8 16H11.1" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.92"/><circle cx="5.5" cy="16" r="1.15" fill="#A7F3D0"/></svg></span><span class="brand-copy"><small class="brand-eyebrow">Parcel Smart</small><strong>Parcel Smart</strong><small data-i18n="brand.sub">Canada Shipping OS</small></span></a>
+        <nav class="nav">
+          <a href="/index.html#platform" data-i18n="nav.platform">Platform</a>
+          <a href="/pricing.html" data-i18n="nav.pricing">Pricing</a>
+          <a href="/integrations.html" data-i18n="nav.integrations">Integrations</a>
+          <a href="/faq.html" data-i18n="nav.faq">FAQ</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="lang-switch" id="langToggle" type="button">中文</button>
+          <a class="text-link" href="/login.html" data-i18n="nav.login">Log in</a>
+          <a class="text-link" href="/demo.html" data-i18n="nav.demo">Book demo</a>
+          <a class="button button-primary" href="/signup.html" data-i18n="nav.cta">Start free</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="section page-hero entry-hero">
+          <div class="entry-grid entry-grid-login">
+            <article class="entry-card entry-form-card">
+              <span class="eyebrow" data-i18n="login.eyebrow">Welcome back</span>
+              <h1 class="page-title" data-i18n="login.title">Pick up your shipping day where your team left off.</h1>
+              <p class="page-subtitle" data-i18n="login.text">Log in to check rate decisions, print labels, review exceptions, and keep ops moving without switching tools.</p>
+
+              <form class="entry-form">
+                <label>
+                  <span data-i18n="login.form.email">Work email</span>
+                  <input type="email" placeholder="ops@brand.ca" />
+                </label>
+                <label>
+                  <span data-i18n="login.form.password">Password</span>
+                  <input type="password" placeholder="••••••••" />
+                </label>
+                <div class="form-inline-row">
+                  <label class="checkbox-row"><input type="checkbox" checked /> <span data-i18n="login.form.remember">Keep me signed in on this device</span></label>
+                  <a class="text-link" href="/signup.html" data-i18n="login.form.forgot">Need access instead?</a>
+                </div>
+                <button class="button button-primary wide" type="button" data-i18n="login.form.submit">Log in to Parcel Smart</button>
+              </form>
+
+              <div class="entry-mini-proof">
+                <div>
+                  <strong>SSO</strong>
+                  <span data-i18n="login.proof1">Google and Microsoft-ready team access</span>
+                </div>
+                <div>
+                  <strong>2FA</strong>
+                  <span data-i18n="login.proof2">Extra protection for admin and finance workflows</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="entry-card entry-story-card accent-card">
+              <div class="card-head">
+                <span class="summary-label" data-i18n="login.panel.kicker">Inside the workspace</span>
+                <span class="tag green" data-i18n="login.panel.badge">Live ops</span>
+              </div>
+              <h3 data-i18n="login.panel.title">The dashboard opens straight into what matters next.</h3>
+              <p data-i18n="login.panel.text">Operators see labels to print, pickups to monitor, and exceptions that need a decision — with the same Parcel Smart visual language the homepage promises.</p>
+              <div class="entry-status-list">
+                <div class="entry-status-row"><strong>18</strong><span data-i18n="login.panel.item1">labels queued for print</span></div>
+                <div class="entry-status-row"><strong>7</strong><span data-i18n="login.panel.item2">pickup scans still pending</span></div>
+                <div class="entry-status-row"><strong>3</strong><span data-i18n="login.panel.item3">address issues awaiting review</span></div>
+              </div>
+              <div class="entry-note-card">
+                <span class="card-kicker" data-i18n="login.note.kicker">Need a new workspace?</span>
+                <p data-i18n="login.note.text">Create a free account for merchants, or book a guided rollout if you are standardizing a larger shipping operation.</p>
+                <div class="inline-actions">
+                  <a class="button button-light" href="/signup.html" data-i18n="login.note.primary">Create account</a>
+                  <a class="button button-ghost" href="/demo.html" data-i18n="login.note.secondary">Book demo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-brand-lockup"><span class="brand-mark footer-brand-mark">PS</span><div><strong>Parcel Smart</strong><p data-i18n="footer.text">Canada shipping rate comparison, label buying, automation, and shipment management platform.</p></div></div>
+        <div class="footer-links"><a href="/pricing.html" data-i18n="footer.pricing">Pricing</a><a href="/integrations.html" data-i18n="footer.integrations">Integrations</a><a href="/faq.html" data-i18n="footer.faq">FAQ</a><a href="/signup.html" data-i18n="footer.start">Start free</a></div>
+      </footer>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

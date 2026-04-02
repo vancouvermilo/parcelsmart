@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parcel Smart — Shipping OS for Canadian Merchants</title>
+    <meta
+      name="description"
+      content="Parcel Smart helps Canadian merchants compare carrier rates, generate labels, automate shipping rules, and manage shipments from one polished shipping workspace."
+    />
+    <meta name="theme-color" content="#0f2e76" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Parcel Smart" />
+    <meta property="og:title" content="Parcel Smart — Shipping OS for Canadian Merchants" />
+    <meta
+      property="og:description"
+      content="Compare rates, buy labels, automate shipping rules, and manage every shipment from one cleaner Canada-first workspace."
+    />
+    <meta property="og:image" content="/og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Parcel Smart — Shipping OS for Canadian Merchants" />
+    <meta
+      name="twitter:description"
+      content="Compare rates, buy labels, automate shipping rules, and manage every shipment from one cleaner Canada-first workspace."
+    />
+    <meta name="twitter:image" content="/og-image.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="page-bg"></div>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="/index.html" aria-label="Parcel Smart home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 9.5C8 7.567 9.567 6 11.5 6H16.9C22.478 6 27 10.522 27 16.1C27 21.678 22.478 26.2 16.9 26.2H14V21.1H16.5C19.538 21.1 22 18.638 22 15.6C22 12.562 19.538 10.1 16.5 10.1H13.1V27H8V9.5Z" fill="white"/>
+              <path d="M14 15.8H19.4C21.278 15.8 22.8 17.322 22.8 19.2C22.8 21.078 21.278 22.6 19.4 22.6H14V15.8Z" fill="#A7F3D0"/>
+              <path d="M6.8 16H11.1" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.92"/>
+              <circle cx="5.5" cy="16" r="1.15" fill="#A7F3D0"/>
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <small class="brand-eyebrow">Parcel Smart</small>
+            <strong>Parcel Smart</strong>
+            <small data-i18n="brand.sub">Canada Shipping OS</small>
+          </span>
+        </a>
+
+        <nav class="nav">
+          <a href="/index.html#platform" data-i18n="nav.platform">Platform</a>
+          <a href="/pricing.html" data-i18n="nav.pricing">Pricing</a>
+          <a href="/integrations.html" data-i18n="nav.integrations">Integrations</a>
+          <a href="/faq.html" data-i18n="nav.faq">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="lang-switch" id="langToggle" type="button">中文</button>
+          <a class="text-link" href="/login.html" data-i18n="nav.login">Log in</a>
+          <a class="text-link" href="/demo.html" data-i18n="nav.demo">Book demo</a>
+          <a class="button button-primary" href="/signup.html" data-i18n="nav.cta">Start free</a>
+        </div>
+      </header>
+
+      <main id="home">
+        <section class="hero section section-tight">
+          <div class="hero-copy hero-copy-simplified">
+            <div class="hero-intro-stack">
+              <div class="eyebrow" data-i18n="hero.eyebrow">Built for modern Canadian shipping teams</div>
+              <h1 data-i18n="hero.title">Compare, label, automate, and manage every shipment from one cleaner workspace.</h1>
+              <p class="hero-text" data-i18n="hero.text">
+                Parcel Smart is a Canada-first 比价打单平台 for merchants and fulfillment teams that want better rate visibility, faster label creation, clearer shipment operations, and a more polished shipping workflow.
+              </p>
+            </div>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="/signup.html" data-i18n="hero.primary">Create free account</a>
+              <a class="button button-secondary" href="/demo.html" data-i18n="hero.secondary">Book a demo</a>
+            </div>
+
+            <div class="hero-callout-bar">
+              <span class="callout-pill">Canada-first</span>
+              <span class="callout-pill">Multi-carrier</span>
+              <span class="callout-pill">Merchant + 3PL ready</span>
+            </div>
+
+            <div class="hero-quick-strip" aria-label="Parcel Smart workflow highlights">
+              <article class="quick-visual-card">
+                <span class="quick-icon quick-icon-rates">↗</span>
+                <div>
+                  <strong data-i18n="hero.quick1.title">Rate visibility</strong>
+                  <small data-i18n="hero.quick1.text">Compare price, ETA, and best-fit recommendations at a glance.</small>
+                </div>
+              </article>
+              <article class="quick-visual-card">
+                <span class="quick-icon quick-icon-label">▣</span>
+                <div>
+                  <strong data-i18n="hero.quick2.title">Label in one flow</strong>
+                  <small data-i18n="hero.quick2.text">Move from quote to purchased label without portal hopping.</small>
+                </div>
+              </article>
+              <article class="quick-visual-card">
+                <span class="quick-icon quick-icon-ops">◎</span>
+                <div>
+                  <strong data-i18n="hero.quick3.title">Ops control</strong>
+                  <small data-i18n="hero.quick3.text">Keep pickups, exceptions, and shipment stages visible for the team.</small>
+                </div>
+              </article>
+            </div>
+
+            <div class="hero-platform-points">
+              <div class="hero-point">
+                <strong data-i18n="hero.proof1.value">23%</strong>
+                <span data-i18n="hero.proof1.label">Average rate savings surfaced against retail pricing</span>
+              </div>
+              <div class="hero-point">
+                <strong data-i18n="hero.proof2.value">60 sec</strong>
+                <span data-i18n="hero.proof2.label">From shipment input to purchased label</span>
+              </div>
+              <div class="hero-point">
+                <strong data-i18n="hero.proof3.value">EN / 中文</strong>
+                <span data-i18n="hero.proof3.label">Bilingual workflow for teams serving diverse merchants</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-illustration-block">
+              <div class="illustration-copy">
+                <span class="summary-label" data-i18n="hero.illustration.kicker">Visual workflow</span>
+                <strong data-i18n="hero.illustration.title">From order intake to doorstep delivery in one branded operating layer</strong>
+                <p data-i18n="hero.illustration.text">A flatter, richer product scene makes Parcel Smart feel like a real platform instead of a row of feature icons.</p>
+              </div>
+              <div class="hero-illustration-frame" aria-label="Parcel Smart shipping illustration">
+                <svg class="hero-illustration" viewBox="0 0 720 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="psHeroBg" x1="84" y1="36" x2="625" y2="371" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#EAF2FF"/>
+                      <stop offset="1" stop-color="#F4FFFD"/>
+                    </linearGradient>
+                    <linearGradient id="psHeroPanel" x1="221" y1="109" x2="501" y2="357" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#1753D0"/>
+                      <stop offset="1" stop-color="#0EA5A4"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="24" y="28" width="672" height="364" rx="42" fill="url(#psHeroBg)"/>
+                  <circle cx="117" cy="98" r="44" fill="#DCE8FF"/>
+                  <circle cx="610" cy="328" r="54" fill="#D8F7F1"/>
+                  <path d="M127 265C176.318 211.032 227.212 184.861 279.676 186.485C340.815 188.378 370.242 248.191 431.266 248.191C485.794 248.191 522.392 184.962 596 148" stroke="#9CB9FF" stroke-width="16" stroke-linecap="round" stroke-dasharray="1 28"/>
+                  <rect x="70" y="178" width="168" height="128" rx="26" fill="#fff"/>
+                  <rect x="92" y="200" width="124" height="18" rx="9" fill="#DCE8FF"/>
+                  <rect x="92" y="230" width="146" height="18" rx="9" fill="#EAF2FF"/>
+                  <rect x="92" y="260" width="102" height="14" rx="7" fill="#CDE9E5"/>
+                  <rect x="300" y="92" width="232" height="244" rx="34" fill="url(#psHeroPanel)"/>
+                  <rect x="324" y="122" width="184" height="118" rx="22" fill="#fff" fill-opacity="0.96"/>
+                  <rect x="342" y="144" width="76" height="14" rx="7" fill="#D7E5FF"/>
+                  <rect x="342" y="172" width="148" height="14" rx="7" fill="#EEF5FF"/>
+                  <rect x="342" y="202" width="116" height="16" rx="8" fill="#C8F0E9"/>
+                  <rect x="324" y="258" width="86" height="54" rx="18" fill="#0F2E76" fill-opacity="0.16"/>
+                  <rect x="422" y="258" width="86" height="54" rx="18" fill="#fff" fill-opacity="0.18"/>
+                  <rect x="546" y="190" width="108" height="96" rx="26" fill="#fff"/>
+                  <path d="M580 214H622V248H580L566 231L580 214Z" fill="#2563EB"/>
+                  <circle cx="586" cy="286" r="12" fill="#113584"/>
+                  <circle cx="625" cy="286" r="12" fill="#113584"/>
+                  <rect x="570" y="124" width="78" height="44" rx="18" fill="#113584"/>
+                  <path d="M594 146H624" stroke="#A7F3D0" stroke-width="8" stroke-linecap="round"/>
+                  <rect x="114" y="115" width="64" height="42" rx="16" fill="#0EA5A4" fill-opacity="0.18"/>
+                  <path d="M131 136H161" stroke="#0EA5A4" stroke-width="8" stroke-linecap="round"/>
+                  <path d="M594 94C594 78.536 606.536 66 622 66C637.464 66 650 78.536 650 94C650 109.464 637.464 122 622 122" stroke="#2563EB" stroke-width="10" stroke-linecap="round"/>
+                </svg>
+                <div class="illustration-badges">
+                  <span class="scene-pill" data-i18n="hero.scene.one">Orders + quotes</span>
+                  <span class="scene-pill" data-i18n="hero.scene.two">Label purchase</span>
+                  <span class="scene-pill" data-i18n="hero.scene.three">Delivery visibility</span>
+                </div>
+              </div>
+            </div>
+            <div class="hero-panel dashboard-shell dashboard-shell-clean hero-panel-simplified">
+              <div class="hero-panel-head hero-panel-head-clean">
+                <div>
+                  <span class="pill success" data-i18n="dashboard.badge">Live compare + label workflow</span>
+                  <h2 data-i18n="dashboard.title">Shipment command center</h2>
+                </div>
+                <div class="panel-status">
+                  <span class="status-dot"></span>
+                  <span class="muted" data-i18n="dashboard.day">Today · 128 shipments</span>
+                </div>
+              </div>
+
+              <section class="hero-workspace-card hero-workspace-card-simplified">
+                <div class="workspace-overview-bar workspace-overview-bar-tight">
+                  <div class="workspace-overview-copy">
+                    <span class="workspace-label" data-i18n="dashboard.sidebarLabel">Workspace</span>
+                    <strong data-i18n="dashboard.sidebarTitle">Rate compare</strong>
+                    <p data-i18n="dashboard.sidebarText">Quotes, saved rules, carrier mix, label actions, and shipment states in one place.</p>
+                  </div>
+                  <div class="toolbar-card workspace-order-card">
+                    <span class="summary-label" data-i18n="dashboard.toolbarLabel">Shipment</span>
+                    <strong data-i18n="dashboard.toolbarTitle">Order #PS-20481</strong>
+                    <small data-i18n="dashboard.route1">Toronto → Vancouver · 2.4 kg</small>
+                    <div class="toolbar-pills">
+                      <span class="tag blue" data-i18n="dashboard.tag1">Best price</span>
+                      <span class="tag" data-i18n="dashboard.tag2">Label ready</span>
+                    </div>
+                  </div>
+                </div>
+
+                <section class="compare-board compare-board-rich compare-board-primary">
+                  <div class="compare-header compare-header-stacked">
+                    <div>
+                      <span data-i18n="dashboard.compareTitle">Live carrier comparison</span>
+                      <strong data-i18n="dashboard.compareMeta">3 matched services</strong>
+                    </div>
+                    <div class="mini-metrics">
+                      <div>
+                        <strong>2m 18s</strong>
+                        <span data-i18n="dashboard.metricQuick1">quote response</span>
+                      </div>
+                      <div>
+                        <strong>$3.22</strong>
+                        <span data-i18n="dashboard.metricQuick2">best delta</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="quote-summary quote-summary-inline">
+                    <div>
+                      <span class="summary-label" data-i18n="quote.summary.kicker">Quote request</span>
+                      <strong data-i18n="quote.summary.title">3 services ranked for this parcel</strong>
+                      <small data-i18n="quote.summary.meta">Dim weight checked · Residential surcharge included · Saturday not needed</small>
+                    </div>
+                    <div class="quote-filter-pills">
+                      <span class="tag blue" data-i18n="quote.filter1">Best value</span>
+                      <span class="tag" data-i18n="quote.filter2">Fastest</span>
+                      <span class="tag" data-i18n="quote.filter3">Lowest cost</span>
+                    </div>
+                  </div>
+
+                  <div class="rate-table">
+                    <div class="rate-row featured">
+                      <div>
+                        <div class="rate-brand">
+                          <strong>Canada Post Expedited</strong>
+                          <span class="tag green" data-i18n="dashboard.row1.badge">Recommended</span>
+                        </div>
+                        <small data-i18n="dashboard.route1">Toronto → Vancouver · 2.4 kg</small>
+                      </div>
+                      <div class="rate-meta">
+                        <strong>$13.42</strong>
+                        <small data-i18n="dashboard.fast1">2–4 business days</small>
+                      </div>
+                      <div class="rate-action">
+                        <span class="saving" data-i18n="dashboard.row1.save">Save 18%</span>
+                        <button class="ghost-chip" type="button" data-i18n="dashboard.row1.cta">Buy label</button>
+                      </div>
+                    </div>
+
+                    <div class="rate-row">
+                      <div>
+                        <strong>Purolator Ground</strong>
+                        <small data-i18n="dashboard.route2">Toronto → Vancouver · 2.4 kg</small>
+                      </div>
+                      <div class="rate-meta">
+                        <strong>$14.18</strong>
+                        <small data-i18n="dashboard.fast2">1–3 business days</small>
+                      </div>
+                      <div class="rate-action">
+                        <span class="muted" data-i18n="dashboard.row2.save">Fastest in lane</span>
+                        <button class="ghost-chip" type="button" data-i18n="dashboard.row2.cta">Select</button>
+                      </div>
+                    </div>
+
+                    <div class="rate-row">
+                      <div>
+                        <strong>ICS Standard</strong>
+                        <small data-i18n="dashboard.route3">Toronto → Vancouver · 2.4 kg</small>
+                      </div>
+                      <div class="rate-meta">
+                        <strong>$12.96</strong>
+                        <small data-i18n="dashboard.fast3">3–5 business days</small>
+                      </div>
+                      <div class="rate-action">
+                        <span class="muted" data-i18n="dashboard.row3.save">Budget option</span>
+                        <button class="ghost-chip" type="button" data-i18n="dashboard.row3.cta">Select</button>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="ops-card hero-queue-card">
+                  <div class="card-head">
+                    <span class="summary-label" data-i18n="dashboard.opsTitle">Shipment visibility</span>
+                    <strong data-i18n="dashboard.opsMetaCompact">84 labels · 11 pickups · 4 exceptions</strong>
+                  </div>
+                  <div class="shipment-queue-preview compact-queue-preview">
+                    <div class="queue-row">
+                      <strong>#PS-20481</strong>
+                      <span data-i18n="queue.r1.stage">Label created</span>
+                      <span class="tag green" data-i18n="queue.r1.badge">On track</span>
+                    </div>
+                    <div class="queue-row">
+                      <strong>#PS-20476</strong>
+                      <span data-i18n="queue.r2.stage">Awaiting pickup scan</span>
+                      <span class="tag" data-i18n="queue.r2.badge">Watch</span>
+                    </div>
+                  </div>
+                </section>
+              </section>
+            </div>
+          </div>
+        </section>
+
+        <section class="section logo-strip">
+          <span data-i18n="logos.label">Trusted by fast-moving ecommerce and fulfillment teams</span>
+          <div class="logo-row">
+            <span>Shopify</span>
+            <span>WooCommerce</span>
+            <span>Canada Post</span>
+            <span>Purolator</span>
+            <span>ICS</span>
+            <span>3PL Teams</span>
+          </div>
+        </section>
+
+        <section class="section illustration-gallery-section">
+          <div class="section-heading compact">
+            <div>
+              <span class="eyebrow" data-i18n="gallery.eyebrow">Illustrated product story</span>
+              <h2 data-i18n="gallery.title">More branded scenes, so the homepage feels like a product universe instead of a single hero plus text blocks.</h2>
+            </div>
+            <p data-i18n="gallery.text">These cards keep the flat design style, but spread visual storytelling across intake, warehouse action, and customer delivery touchpoints.</p>
+          </div>
+          <div class="scene-card-grid three-up">
+            <article class="scene-card">
+              <div class="scene-card-copy">
+                <span class="card-kicker" data-i18n="gallery.card1.kicker">Merchant intake</span>
+                <h3 data-i18n="gallery.card1.title">Orders land in one calmer intake board before rates are compared.</h3>
+                <p data-i18n="gallery.card1.text">A clean intake scene helps buyers picture Parcel Smart as the layer between stores, teams, and shipment execution.</p>
+              </div>
+              <svg class="scene-card-visual" viewBox="0 0 520 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                <rect x="18" y="20" width="484" height="220" rx="28" fill="#EEF4FF"/>
+                <rect x="48" y="56" width="160" height="148" rx="22" fill="#FFFFFF"/>
+                <rect x="74" y="84" width="88" height="12" rx="6" fill="#D7E4FF"/>
+                <rect x="74" y="108" width="106" height="10" rx="5" fill="#EDF4FF"/>
+                <rect x="74" y="136" width="98" height="42" rx="14" fill="#CFF4EC"/>
+                <rect x="236" y="44" width="218" height="52" rx="18" fill="#FFFFFF"/>
+                <rect x="236" y="108" width="218" height="44" rx="18" fill="#DCE8FF"/>
+                <rect x="236" y="164" width="218" height="32" rx="16" fill="#FFFFFF"/>
+                <circle cx="270" cy="70" r="10" fill="#2563EB"/>
+                <circle cx="270" cy="130" r="10" fill="#0EA5A4"/>
+                <circle cx="270" cy="180" r="10" fill="#113584"/>
+              </svg>
+              <div class="mini-scene-badges">
+                <span class="scene-pill">Shopify</span>
+                <span class="scene-pill">CSV</span>
+                <span class="scene-pill">Marketplace</span>
+              </div>
+            </article>
+            <article class="scene-card scene-card-dark">
+              <div class="scene-card-copy">
+                <span class="card-kicker" data-i18n="gallery.card2.kicker">Warehouse flow</span>
+                <h3 data-i18n="gallery.card2.title">Pick, pack, and label moments now show up as a real mid-funnel scene.</h3>
+                <p data-i18n="gallery.card2.text">Instead of only describing ops control, the site now visualizes the handoff from routing to printed label to outbound parcel.</p>
+              </div>
+              <svg class="scene-card-visual" viewBox="0 0 520 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                <rect x="18" y="20" width="484" height="220" rx="28" fill="#113584"/>
+                <rect x="48" y="66" width="144" height="128" rx="24" fill="#F6FAFF"/>
+                <rect x="74" y="92" width="74" height="12" rx="6" fill="#D7E4FF"/>
+                <rect x="74" y="116" width="92" height="10" rx="5" fill="#EDF4FF"/>
+                <rect x="74" y="144" width="88" height="34" rx="12" fill="#CFF4EC"/>
+                <rect x="222" y="78" width="110" height="98" rx="24" fill="#2563EB"/>
+                <rect x="248" y="106" width="58" height="10" rx="5" fill="#EAF2FF"/>
+                <rect x="248" y="126" width="42" height="8" rx="4" fill="#BFD4FF"/>
+                <path d="M350 140C378 106 410 96 446 104C460 108 474 116 490 130" stroke="#8CB8FF" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 18"/>
+                <rect x="374" y="132" width="86" height="62" rx="20" fill="#F6FBFF"/>
+                <path d="M398 150H434V174H398L386 162L398 150Z" fill="#0EA5A4"/>
+                <circle cx="408" cy="198" r="8" fill="#A7F3D0"/>
+                <circle cx="434" cy="198" r="8" fill="#A7F3D0"/>
+              </svg>
+              <div class="mini-scene-badges">
+                <span class="scene-pill">Pick</span>
+                <span class="scene-pill">Label</span>
+                <span class="scene-pill">Dispatch</span>
+              </div>
+            </article>
+            <article class="scene-card">
+              <div class="scene-card-copy">
+                <span class="card-kicker" data-i18n="gallery.card3.kicker">Customer visibility</span>
+                <h3 data-i18n="gallery.card3.title">Support teams get a more visual delivery and exception snapshot.</h3>
+                <p data-i18n="gallery.card3.text">The homepage now hints at the post-purchase experience too, so the brand feels broader than rate shopping alone.</p>
+              </div>
+              <svg class="scene-card-visual" viewBox="0 0 520 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                <rect x="18" y="20" width="484" height="220" rx="28" fill="#F4FAFF"/>
+                <rect x="52" y="50" width="188" height="164" rx="24" fill="#FFFFFF"/>
+                <rect x="78" y="78" width="92" height="12" rx="6" fill="#D7E4FF"/>
+                <rect x="78" y="102" width="118" height="10" rx="5" fill="#EDF4FF"/>
+                <rect x="78" y="136" width="134" height="18" rx="9" fill="#BED4FF"/>
+                <rect x="78" y="166" width="112" height="18" rx="9" fill="#CFF4EC"/>
+                <rect x="276" y="74" width="182" height="118" rx="26" fill="#1753D0"/>
+                <rect x="304" y="104" width="98" height="12" rx="6" fill="#EAF2FF"/>
+                <rect x="304" y="126" width="76" height="10" rx="5" fill="#BED4FF"/>
+                <rect x="304" y="150" width="88" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.92"/>
+                <circle cx="404" cy="190" r="26" fill="#D8F7F1"/>
+                <path d="M392 190L401 199L417 181" stroke="#0EA5A4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <div class="mini-scene-badges">
+                <span class="scene-pill">Tracking</span>
+                <span class="scene-pill">Support</span>
+                <span class="scene-pill">Exceptions</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section below-fold-section" id="platform">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow" data-i18n="belowFold.eyebrow">Beyond the first screen</span>
+              <h2 data-i18n="belowFold.title">Go deeper into labels, service scoring, and the shipment queue when you need the full product story.</h2>
+            </div>
+            <p data-i18n="belowFold.text">The homepage still feels like a product platform, but the supporting detail now sits below the fold so the opening view stays calmer and easier to scan.</p>
+          </div>
+
+          <div class="support-strip support-strip-balanced below-fold-grid">
+            <section class="compare-board comparison-matrix-card compact-card support-card">
+              <div class="card-head">
+                <span class="summary-label" data-i18n="matrix.kicker">Service matrix</span>
+                <span class="tag blue" data-i18n="matrix.badge">Buyer-ready view</span>
+              </div>
+              <div class="matrix-table">
+                <div class="matrix-row matrix-head">
+                  <span data-i18n="matrix.col1">Carrier</span>
+                  <span data-i18n="matrix.col2">Transit</span>
+                  <span data-i18n="matrix.col3">Score</span>
+                  <span data-i18n="matrix.col4">Notes</span>
+                </div>
+                <div class="matrix-row featured">
+                  <strong>Canada Post</strong>
+                  <span data-i18n="matrix.r1.transit">2–4 days</span>
+                  <span>96</span>
+                  <span data-i18n="matrix.r1.note">Best landed value</span>
+                </div>
+                <div class="matrix-row">
+                  <strong>Purolator</strong>
+                  <span data-i18n="matrix.r2.transit">1–3 days</span>
+                  <span>92</span>
+                  <span data-i18n="matrix.r2.note">Fastest promise</span>
+                </div>
+                <div class="matrix-row">
+                  <strong>ICS</strong>
+                  <span data-i18n="matrix.r3.transit">3–5 days</span>
+                  <span>88</span>
+                  <span data-i18n="matrix.r3.note">Lowest base rate</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="label-card flow-card compact-card support-card">
+              <div class="card-head">
+                <span class="summary-label" data-i18n="dashboard.labelTitle">Label purchase</span>
+                <span class="tag green" data-i18n="dashboard.labelBadge">Ready to print</span>
+              </div>
+              <div class="flow-steps flow-steps-compact">
+                <div class="flow-step is-done">
+                  <span class="flow-index">1</span>
+                  <div>
+                    <strong data-i18n="flow.step1.title">Quote selected</strong>
+                    <small data-i18n="flow.step1.text">Recommended service applied to the order.</small>
+                  </div>
+                </div>
+                <div class="flow-step is-done">
+                  <span class="flow-index">2</span>
+                  <div>
+                    <strong data-i18n="flow.step2.title">Address validated</strong>
+                    <small data-i18n="flow.step2.text">Postal code and unit format confirmed.</small>
+                  </div>
+                </div>
+                <div class="flow-step is-active">
+                  <span class="flow-index">3</span>
+                  <div>
+                    <strong data-i18n="flow.step3.title">Label generated</strong>
+                    <small data-i18n="flow.step3.text">Tracking synced back to store and ops queue.</small>
+                  </div>
+                </div>
+              </div>
+              <div class="label-preview label-preview-rich label-preview-inline">
+                <div class="label-sheet">
+                  <div class="label-sheet-top">
+                    <span>PARCEL SMART</span>
+                    <span>EXP</span>
+                  </div>
+                  <div class="barcode"></div>
+                  <div class="label-address">
+                    <strong data-i18n="dashboard.labelTo">To: Vancouver, BC</strong>
+                    <small data-i18n="dashboard.labelFrom">From: Toronto, ON</small>
+                  </div>
+                </div>
+                <div class="label-actions">
+                  <strong data-i18n="dashboard.labelActionTitle">Label generated</strong>
+                  <small data-i18n="dashboard.labelActionText">Printer-ready PDF, tracking synced automatically, and shipment status visible in the same queue.</small>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <section class="ops-card dashboard-card-rich below-fold-ops">
+            <div class="card-head">
+              <span class="summary-label" data-i18n="dashboard.opsTitle">Shipment visibility</span>
+              <strong data-i18n="dashboard.opsMeta">Monitor by stage</strong>
+            </div>
+            <div class="ops-band-grid">
+              <div class="ops-stats">
+                <div>
+                  <strong>84</strong>
+                  <span data-i18n="dashboard.metric1">Labels created today</span>
+                </div>
+                <div>
+                  <strong>11</strong>
+                  <span data-i18n="dashboard.metric2">Awaiting pickup</span>
+                </div>
+                <div>
+                  <strong>4</strong>
+                  <span data-i18n="dashboard.metric3">Exceptions flagged</span>
+                </div>
+              </div>
+              <div class="shipment-queue-preview">
+                <div class="queue-head">
+                  <span data-i18n="queue.title">Live shipment board</span>
+                  <small data-i18n="queue.meta">Ops + support shared view</small>
+                </div>
+                <div class="queue-row">
+                  <strong>#PS-20481</strong>
+                  <span data-i18n="queue.r1.stage">Label created</span>
+                  <span class="tag green" data-i18n="queue.r1.badge">On track</span>
+                </div>
+                <div class="queue-row">
+                  <strong>#PS-20476</strong>
+                  <span data-i18n="queue.r2.stage">Awaiting pickup scan</span>
+                  <span class="tag" data-i18n="queue.r2.badge">Watch</span>
+                </div>
+                <div class="queue-row">
+                  <strong>#PS-20465</strong>
+                  <span data-i18n="queue.r3.stage">Address exception</span>
+                  <span class="tag warning-tag" data-i18n="queue.r3.badge">Action needed</span>
+                </div>
+              </div>
+            </div>
+            <div class="ops-timeline">
+              <div><span class="timeline-dot done"></span><span data-i18n="dashboard.timeline1">Created</span></div>
+              <div><span class="timeline-dot progress"></span><span data-i18n="dashboard.timeline2">In transit</span></div>
+              <div><span class="timeline-dot alert"></span><span data-i18n="dashboard.timeline3">Needs attention</span></div>
+            </div>
+          </section>
+        </section>
+
+        <section class="section platform-section">
+          <div class="section-heading platform-heading">
+            <div>
+              <span class="eyebrow" data-i18n="platform.eyebrow">Platform overview</span>
+              <h2 data-i18n="platform.title">One operating layer for rate shopping, label buying, shipment control, and team-wide visibility.</h2>
+            </div>
+            <p data-i18n="platform.text">
+              Parcel Smart gives merchants and ops teams a more premium workflow: compare carrier outcomes side by side, buy the right label instantly, automate repeat decisions, and keep the shipment queue visible from one dashboard.
+            </p>
+          </div>
+
+          <div class="platform-storyboard">
+            <article class="storyboard-card">
+              <div class="storyboard-copy">
+                <span class="card-kicker" data-i18n="platform.story1.kicker">Flat-design scene</span>
+                <h3 data-i18n="platform.story1.title">A visual compare-and-route board buyers can actually picture using</h3>
+                <p data-i18n="platform.story1.text">Large product-style illustration blocks add depth and make the homepage feel less abstract.</p>
+              </div>
+              <svg class="storyboard-illustration" viewBox="0 0 640 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                <rect x="24" y="28" width="592" height="264" rx="34" fill="#EEF4FF"/>
+                <rect x="56" y="62" width="198" height="198" rx="24" fill="#fff"/>
+                <rect x="82" y="94" width="146" height="18" rx="9" fill="#D8E6FF"/>
+                <rect x="82" y="126" width="112" height="16" rx="8" fill="#C8F0E9"/>
+                <rect x="82" y="156" width="128" height="16" rx="8" fill="#E9F1FF"/>
+                <rect x="292" y="78" width="288" height="56" rx="20" fill="#FFFFFF"/>
+                <rect x="292" y="146" width="288" height="56" rx="20" fill="#DCE8FF"/>
+                <rect x="292" y="214" width="288" height="46" rx="20" fill="#CFF4EC"/>
+                <circle cx="328" cy="106" r="12" fill="#2563EB"/>
+                <circle cx="328" cy="174" r="12" fill="#1753D0"/>
+                <circle cx="328" cy="237" r="12" fill="#0EA5A4"/>
+                <rect x="352" y="96" width="110" height="12" rx="6" fill="#D6E4FF"/>
+                <rect x="352" y="116" width="62" height="10" rx="5" fill="#EDF4FF"/>
+                <rect x="352" y="164" width="144" height="12" rx="6" fill="#BFD4FF"/>
+                <rect x="352" y="184" width="80" height="10" rx="5" fill="#EAF2FF"/>
+                <rect x="352" y="227" width="120" height="12" rx="6" fill="#9DE3D3"/>
+                <rect x="352" y="247" width="74" height="10" rx="5" fill="#ECFFFA"/>
+                <rect x="500" y="92" width="54" height="28" rx="14" fill="#113584"/>
+                <rect x="500" y="160" width="54" height="28" rx="14" fill="#1753D0"/>
+                <rect x="500" y="223" width="54" height="28" rx="14" fill="#0EA5A4"/>
+              </svg>
+            </article>
+            <article class="storyboard-card storyboard-card-accent">
+              <div class="storyboard-copy">
+                <span class="card-kicker" data-i18n="platform.story2.kicker">Operations mural</span>
+                <h3 data-i18n="platform.story2.title">Labels, handoff, and shipment follow-up shown as one continuous scene</h3>
+                <p data-i18n="platform.story2.text">The visual system stays simple and flat, but now there are actual illustrations carrying the story.</p>
+              </div>
+              <svg class="storyboard-illustration" viewBox="0 0 640 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                <rect x="28" y="28" width="584" height="264" rx="34" fill="#113584"/>
+                <rect x="66" y="74" width="154" height="170" rx="28" fill="#F5F8FF"/>
+                <rect x="92" y="104" width="104" height="14" rx="7" fill="#D9E6FF"/>
+                <rect x="92" y="130" width="82" height="12" rx="6" fill="#ECF3FF"/>
+                <rect x="92" y="156" width="110" height="54" rx="18" fill="#CFF4EC"/>
+                <rect x="252" y="96" width="136" height="124" rx="28" fill="#2563EB"/>
+                <rect x="276" y="122" width="88" height="14" rx="7" fill="#EAF2FF"/>
+                <rect x="276" y="146" width="72" height="12" rx="6" fill="#BED4FF"/>
+                <rect x="276" y="174" width="88" height="18" rx="9" fill="#A7F3D0"/>
+                <path d="M406 160C438 116 479 102 530 118C560 128 576 146 590 168" stroke="#8CB8FF" stroke-width="12" stroke-linecap="round" stroke-dasharray="1 24"/>
+                <rect x="464" y="156" width="100" height="72" rx="24" fill="#F6FBFF"/>
+                <path d="M492 176H536V202H492L478 189L492 176Z" fill="#0EA5A4"/>
+                <circle cx="502" cy="232" r="11" fill="#A7F3D0"/>
+                <circle cx="538" cy="232" r="11" fill="#A7F3D0"/>
+              </svg>
+            </article>
+          </div>
+
+          <article class="wide-illustration-card">
+            <div class="wide-illustration-copy">
+              <span class="card-kicker" data-i18n="platform.scene.kicker">Operating scene</span>
+              <h3 data-i18n="platform.scene.title">A wider flat-design panorama shows merchants, carriers, and ops working through the same system.</h3>
+              <p data-i18n="platform.scene.text">This adds more illustration weight to the middle of the homepage without turning the site into a cartoon wall or hiding the product story.</p>
+            </div>
+            <div class="wide-illustration-frame">
+              <svg class="wide-illustration" viewBox="0 0 1160 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                <rect x="20" y="26" width="1120" height="368" rx="38" fill="#EEF5FF"/>
+                <circle cx="132" cy="92" r="34" fill="#DCE8FF"/>
+                <circle cx="1034" cy="320" r="42" fill="#D8F7F1"/>
+                <rect x="78" y="120" width="220" height="188" rx="28" fill="#FFFFFF"/>
+                <rect x="108" y="150" width="132" height="16" rx="8" fill="#D7E4FF"/>
+                <rect x="108" y="178" width="164" height="14" rx="7" fill="#EDF4FF"/>
+                <rect x="108" y="208" width="110" height="48" rx="16" fill="#CFF4EC"/>
+                <rect x="340" y="88" width="284" height="242" rx="34" fill="#1753D0"/>
+                <rect x="370" y="122" width="224" height="124" rx="24" fill="#FFFFFF"/>
+                <rect x="396" y="148" width="90" height="14" rx="7" fill="#D7E4FF"/>
+                <rect x="396" y="174" width="162" height="12" rx="6" fill="#EDF4FF"/>
+                <rect x="396" y="202" width="122" height="16" rx="8" fill="#CFF4EC"/>
+                <rect x="370" y="264" width="92" height="40" rx="16" fill="#0F2E76" fill-opacity="0.12"/>
+                <rect x="476" y="264" width="118" height="40" rx="16" fill="#FFFFFF" fill-opacity="0.18"/>
+                <path d="M650 204C710 132 772 104 842 118C902 130 950 172 1004 212" stroke="#9CB9FF" stroke-width="14" stroke-linecap="round" stroke-dasharray="1 26"/>
+                <rect x="760" y="110" width="148" height="94" rx="24" fill="#FFFFFF"/>
+                <path d="M792 134H850V172H792L772 153L792 134Z" fill="#0EA5A4"/>
+                <circle cx="804" cy="210" r="12" fill="#113584"/>
+                <circle cx="846" cy="210" r="12" fill="#113584"/>
+                <rect x="880" y="232" width="182" height="96" rx="26" fill="#FFFFFF"/>
+                <rect x="910" y="258" width="126" height="14" rx="7" fill="#D7E4FF"/>
+                <rect x="910" y="284" width="98" height="12" rx="6" fill="#EDF4FF"/>
+                <rect x="910" y="308" width="82" height="12" rx="6" fill="#CFF4EC"/>
+              </svg>
+              <div class="illustration-badges">
+                <span class="scene-pill" data-i18n="platform.scene.badge1">Merchant intake</span>
+                <span class="scene-pill" data-i18n="platform.scene.badge2">Rate + rule engine</span>
+                <span class="scene-pill" data-i18n="platform.scene.badge3">Carrier handoff</span>
+                <span class="scene-pill" data-i18n="platform.scene.badge4">Ops follow-up</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="platform-grid four-up">
+            <article class="platform-card platform-card-primary visual-platform-card">
+              <div class="platform-card-visual">
+                <span class="platform-icon">↗</span>
+                <div class="mini-bars" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+              <span class="card-kicker" data-i18n="platform.card1.kicker">Rate compare</span>
+              <h3 data-i18n="platform.card1.title">Decision-ready carrier comparison</h3>
+              <p data-i18n="platform.card1.text">See price, delivery promise, and recommendations before you commit to a label.</p>
+              <ul class="mini-list">
+                <li data-i18n="platform.card1.li1">Best value, fastest, and budget views</li>
+                <li data-i18n="platform.card1.li2">Side-by-side service scoring</li>
+              </ul>
+            </article>
+            <article class="platform-card visual-platform-card">
+              <div class="platform-card-visual">
+                <span class="platform-icon">▣</span>
+                <div class="label-mock" aria-hidden="true"></div>
+              </div>
+              <span class="card-kicker" data-i18n="platform.card2.kicker">Label buying</span>
+              <h3 data-i18n="platform.card2.title">Purchase and print in one uninterrupted flow</h3>
+              <p data-i18n="platform.card2.text">No portal hopping, no messy copy-paste. Generate the label and move directly to fulfillment.</p>
+              <ul class="mini-list">
+                <li data-i18n="platform.card2.li1">Address check before purchase</li>
+                <li data-i18n="platform.card2.li2">Tracking sync back to ops</li>
+              </ul>
+            </article>
+            <article class="platform-card visual-platform-card">
+              <div class="platform-card-visual">
+                <span class="platform-icon">◎</span>
+                <div class="status-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+              <span class="card-kicker" data-i18n="platform.card3.kicker">Shipment management</span>
+              <h3 data-i18n="platform.card3.title">Keep every shipment visible after the label is created</h3>
+              <p data-i18n="platform.card3.text">Track stages, surface exceptions, and give teams a clear queue to work from throughout the day.</p>
+              <ul class="mini-list">
+                <li data-i18n="platform.card3.li1">Shared queue for ops and support</li>
+                <li data-i18n="platform.card3.li2">Exception states that stand out fast</li>
+              </ul>
+            </article>
+            <article class="platform-card visual-platform-card">
+              <div class="platform-card-visual">
+                <span class="platform-icon">⚙</span>
+                <div class="rule-lines" aria-hidden="true">
+                  <span></span><span></span>
+                </div>
+              </div>
+              <span class="card-kicker" data-i18n="platform.card4.kicker">Automation</span>
+              <h3 data-i18n="platform.card4.title">Standardize shipping logic with rules</h3>
+              <p data-i18n="platform.card4.text">Route by lane, weight, service level, or account preference to reduce manual work.</p>
+              <ul class="mini-list">
+                <li data-i18n="platform.card4.li1">Apply repeat decisions automatically</li>
+                <li data-i18n="platform.card4.li2">Support merchant and 3PL workflows</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section feature-bands" id="features">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow" data-i18n="features.eyebrow">Core capabilities</span>
+              <h2 data-i18n="features.title">A more complete shipping platform for merchants, operators, and support teams.</h2>
+            </div>
+            <p data-i18n="features.text">The site now tells a broader SaaS story: product depth, operational outcomes, pricing clarity, integration coverage, and self-serve answers — while keeping the Parcel Smart brand feel intact.</p>
+          </div>
+
+          <article class="feature-mural-card">
+            <div class="feature-mural-copy">
+              <span class="card-kicker" data-i18n="features.mural.kicker">Illustrated capability map</span>
+              <h3 data-i18n="features.mural.title">A single flat mural ties rate visibility, labeling, reporting, and bilingual support together.</h3>
+              <p data-i18n="features.mural.text">It keeps the homepage readable, but makes the mid-page feel substantially more visual and product-like than a grid of cards alone.</p>
+            </div>
+            <svg class="feature-mural-visual" viewBox="0 0 1120 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+              <rect x="20" y="20" width="1080" height="320" rx="36" fill="#FFFFFF"/>
+              <rect x="64" y="76" width="200" height="208" rx="26" fill="#EEF4FF"/>
+              <rect x="94" y="106" width="98" height="14" rx="7" fill="#BFD4FF"/>
+              <rect x="94" y="132" width="138" height="12" rx="6" fill="#DDE9FF"/>
+              <rect x="94" y="162" width="34" height="82" rx="17" fill="#2563EB"/>
+              <rect x="138" y="140" width="34" height="104" rx="17" fill="#1753D0"/>
+              <rect x="182" y="178" width="34" height="66" rx="17" fill="#0EA5A4"/>
+              <rect x="304" y="64" width="232" height="230" rx="30" fill="#1753D0"/>
+              <rect x="334" y="96" width="172" height="110" rx="22" fill="#FFFFFF"/>
+              <rect x="354" y="122" width="84" height="14" rx="7" fill="#D6E4FF"/>
+              <rect x="354" y="150" width="126" height="12" rx="6" fill="#EDF4FF"/>
+              <rect x="354" y="176" width="102" height="16" rx="8" fill="#CFF4EC"/>
+              <rect x="334" y="224" width="76" height="42" rx="16" fill="#0F2E76" fill-opacity="0.16"/>
+              <rect x="424" y="224" width="82" height="42" rx="16" fill="#FFFFFF" fill-opacity="0.18"/>
+              <path d="M570 180C620 122 676 104 742 118C790 128 828 158 874 192" stroke="#9CB9FF" stroke-width="14" stroke-linecap="round" stroke-dasharray="1 24"/>
+              <rect x="706" y="74" width="166" height="92" rx="24" fill="#EEF4FF"/>
+              <rect x="736" y="102" width="102" height="12" rx="6" fill="#BED4FF"/>
+              <rect x="736" y="126" width="74" height="10" rx="5" fill="#EAF2FF"/>
+              <circle cx="754" cy="202" r="44" fill="#D8F7F1"/>
+              <rect x="816" y="198" width="220" height="92" rx="24" fill="#113584"/>
+              <rect x="846" y="226" width="76" height="14" rx="7" fill="#B5CCFF"/>
+              <rect x="846" y="252" width="130" height="12" rx="6" fill="#EAF2FF" fill-opacity="0.8"/>
+              <rect x="952" y="88" width="102" height="76" rx="22" fill="#CFF4EC"/>
+              <rect x="978" y="110" width="48" height="12" rx="6" fill="#0F766E" fill-opacity="0.32"/>
+              <rect x="970" y="208" width="90" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.18"/>
+            </svg>
+          </article>
+
+          <div class="feature-grid">
+            <article class="feature-card feature-card-featured feature-card-visual">
+              <div class="feature-visual-band">
+                <span class="feature-glyph">↗</span>
+                <div class="feature-visual-mock metric-mock"><span></span><span></span><span></span></div>
+              </div>
+              <span class="card-kicker" data-i18n="features.card1.kicker">Rate intelligence</span>
+              <h3 data-i18n="features.card1.title">Compare rates with real decision context</h3>
+              <p data-i18n="features.card1.text">View service levels, savings, and routing recommendations in a structured compare board instead of guessing across tabs.</p>
+            </article>
+            <article class="feature-card feature-card-visual">
+              <div class="feature-visual-band">
+                <span class="feature-glyph">◎</span>
+                <div class="feature-visual-mock queue-mock"><span></span><span></span><span></span></div>
+              </div>
+              <span class="card-kicker" data-i18n="features.card2.kicker">Team operations</span>
+              <h3 data-i18n="features.card2.title">Run daily shipping from one queue</h3>
+              <p data-i18n="features.card2.text">Keep labels, pickups, in-transit shipments, and exceptions visible for every operator on the team.</p>
+            </article>
+            <article class="feature-card feature-card-visual">
+              <div class="feature-visual-band">
+                <span class="feature-glyph">EN</span>
+                <div class="feature-visual-mock language-mock"><span>EN</span><span>中</span></div>
+              </div>
+              <span class="card-kicker" data-i18n="features.card3.kicker">Merchant experience</span>
+              <h3 data-i18n="features.card3.title">Support bilingual teams and merchants</h3>
+              <p data-i18n="features.card3.text">Maintain English and Chinese workflows across key navigation, CTA copy, and onboarding moments.</p>
+            </article>
+            <article class="feature-card feature-card-visual">
+              <div class="feature-visual-band">
+                <span class="feature-glyph">⚙</span>
+                <div class="feature-visual-mock automation-mock"><span></span><span></span></div>
+              </div>
+              <span class="card-kicker" data-i18n="features.card4.kicker">Automation</span>
+              <h3 data-i18n="features.card4.title">Apply rules automatically</h3>
+              <p data-i18n="features.card4.text">Use package, zone, speed, or carrier rules to make repeat decisions consistent and fast.</p>
+            </article>
+            <article class="feature-card feature-card-visual">
+              <div class="feature-visual-band">
+                <span class="feature-glyph">◔</span>
+                <div class="feature-visual-mock report-mock"><span></span><span></span><span></span></div>
+              </div>
+              <span class="card-kicker" data-i18n="features.card5.kicker">Reporting</span>
+              <h3 data-i18n="features.card5.title">See cost drift and carrier mix clearly</h3>
+              <p data-i18n="features.card5.text">Understand where you are overspending, which services are trending up, and when routing should change.</p>
+            </article>
+            <article class="feature-card accent-card feature-card-visual feature-card-accent">
+              <div class="feature-visual-band">
+                <span class="feature-glyph">CA</span>
+                <div class="feature-visual-mock map-mock"><span></span><span></span><span></span></div>
+              </div>
+              <span class="card-kicker" data-i18n="features.card6.kicker">Canada-first</span>
+              <h3 data-i18n="features.card6.title">A polished Parcel Smart experience built around Canadian shipping</h3>
+              <p data-i18n="features.card6.text">Keep the brand direction, but present it with the completeness buyers expect from a modern SaaS site.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section workflow-showcase" id="demo">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow" data-i18n="demo.eyebrow">See the workflow</span>
+              <h2 data-i18n="demo.title">From onboarding to live operations, the product story now feels complete.</h2>
+            </div>
+            <p data-i18n="demo.text">The V5 homepage shows a believable product journey: account setup, quotes, label generation, and daily shipment monitoring — not just generic marketing blocks.</p>
+          </div>
+          <div class="workflow-grid">
+            <article class="workflow-card workflow-card-story">
+              <div class="story-preview">
+                <div class="story-panel story-panel-orders">
+                  <span>1</span>
+                  <small data-i18n="demo.story1">Orders in</small>
+                </div>
+                <div class="story-panel story-panel-rates">
+                  <span>2</span>
+                  <small data-i18n="demo.story2">Rates ranked</small>
+                </div>
+                <div class="story-panel story-panel-labels">
+                  <span>3</span>
+                  <small data-i18n="demo.story3">Labels out</small>
+                </div>
+              </div>
+              <span class="card-kicker" data-i18n="demo.card1.kicker">Demo journey</span>
+              <h3 data-i18n="demo.card1.title">Show buyers the product in a real sequence</h3>
+              <p data-i18n="demo.card1.text">Start with account setup, connect store data, compare services, buy labels, then monitor exceptions from the same dashboard.</p>
+              <ul class="bullet-list">
+                <li data-i18n="demo.card1.li1">15-minute guided demo</li>
+                <li data-i18n="demo.card1.li2">Merchant and 3PL use cases</li>
+                <li data-i18n="demo.card1.li3">Bilingual onboarding support</li>
+              </ul>
+            </article>
+            <article class="workflow-card workflow-card-highlight">
+              <div class="card-head">
+                <span class="summary-label" data-i18n="workflow.kicker">Flow preview</span>
+                <span class="tag green" data-i18n="workflow.badge">4-screen story</span>
+              </div>
+              <div class="workflow-lane">
+                <div class="workflow-node">
+                  <strong data-i18n="workflow.node1.title">Import orders</strong>
+                  <small data-i18n="workflow.node1.text">Shopify + CSV + API</small>
+                </div>
+                <div class="workflow-node">
+                  <strong data-i18n="workflow.node2.title">Compare quotes</strong>
+                  <small data-i18n="workflow.node2.text">Price, ETA, margin impact</small>
+                </div>
+                <div class="workflow-node active">
+                  <strong data-i18n="workflow.node3.title">Generate label</strong>
+                  <small data-i18n="workflow.node3.text">PDF + tracking sync</small>
+                </div>
+                <div class="workflow-node">
+                  <strong data-i18n="workflow.node4.title">Monitor queue</strong>
+                  <small data-i18n="workflow.node4.text">Pickup, transit, exceptions</small>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section cta-section">
+          <div class="cta-card two-column-cta">
+            <div id="signup">
+              <span class="eyebrow" data-i18n="cta.eyebrow">Ready to ship smarter</span>
+              <h2 data-i18n="cta.title">Compare rates, buy labels, automate rules, and manage shipments in Parcel Smart.</h2>
+              <p data-i18n="cta.text">Explore pricing, integrations, and FAQ pages — or go straight to a demo, login, or free signup flow.</p>
+            </div>
+            <div class="cta-stack" id="login">
+              <a class="button button-primary button-light wide" href="/signup.html" data-i18n="cta.primary">Create free account</a>
+              <a class="button button-secondary button-ghost wide" href="/demo.html" data-i18n="cta.secondary">Book a demo</a>
+              <a class="text-link light-link" href="/login.html" data-i18n="cta.tertiary">Already have an account? Log in</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <div class="footer-brand-lockup">
+            <span class="brand-mark footer-brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 9.5C8 7.567 9.567 6 11.5 6H16.9C22.478 6 27 10.522 27 16.1C27 21.678 22.478 26.2 16.9 26.2H14V21.1H16.5C19.538 21.1 22 18.638 22 15.6C22 12.562 19.538 10.1 16.5 10.1H13.1V27H8V9.5Z" fill="white"/>
+                <path d="M14 15.8H19.4C21.278 15.8 22.8 17.322 22.8 19.2C22.8 21.078 21.278 22.6 19.4 22.6H14V15.8Z" fill="#A7F3D0"/>
+                <path d="M6.8 16H11.1" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.92"/>
+                <circle cx="5.5" cy="16" r="1.15" fill="#A7F3D0"/>
+              </svg>
+            </span>
+            <div class="brand-copy">
+              <small class="brand-eyebrow">Parcel Smart</small>
+              <strong>Parcel Smart</strong>
+              <p data-i18n="footer.text">Canada shipping rate comparison, label buying, automation, and shipment management platform.</p>
+            </div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="/pricing.html" data-i18n="footer.pricing">Pricing</a>
+          <a href="/integrations.html" data-i18n="footer.integrations">Integrations</a>
+          <a href="/faq.html" data-i18n="footer.faq">FAQ</a>
+          <a href="/demo.html" data-i18n="footer.demo">Demo</a>
+          <a href="/login.html" data-i18n="footer.login">Log in</a>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
